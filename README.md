@@ -1,56 +1,102 @@
-📝 Visualizador de Arquivos TXT
+# 📝 Bloco de Notas
 
-Um aplicativo leve e simples desenvolvido em Python para visualizar arquivos de texto (.txt), inspirado no tradicional Bloco de Notas do Windows.
+Um visualizador de arquivos de texto (`.txt`) desenvolvido em Python, inspirado no tradicional Bloco de Notas do Windows.
 
-O projeto busca oferecer uma maneira prática de abrir e ler arquivos de texto, com uma interface simples e intuitiva, sem funcionalidades desnecessárias.
+O aplicativo foi desenvolvido com foco em simplicidade, leveza e praticidade, oferecendo uma maneira rápida de abrir e visualizar arquivos de texto.
 
-🚀 Funcionalidades
+## ✨ Funcionalidades
 
-Abrir arquivos com extensão .txt.
+- Abertura de arquivos `.txt`.
+- Visualização do conteúdo de arquivos de texto.
+- Interface simples e intuitiva.
+- Aplicação leve e executada localmente.
+- Disponibilizado também como executável para Windows.
 
-Visualizar o conteúdo de arquivos de texto.
+## 🛠️ Tecnologias utilizadas
 
-Interface simples e intuitiva.
+- **Python** – Desenvolvimento da aplicação.
+- **PyInstaller** – Empacotamento e geração do executável Windows.
 
-Aplicação leve, executada localmente.
+## 📂 Estrutura do projeto
 
-🛠️ Tecnologia utilizada
-
-Python – Linguagem utilizada no desenvolvimento.
-
-📂 Estrutura do projeto
-
+```text
 Bloco de Notas/
 │
-├── bloco_de_not.py
+├── assets/                  # Recursos utilizados pela aplicação
+│
+├── build/                   # Arquivos temporários do PyInstaller
+│   └── Bloco de Notas/
+│
+├── dist/                    # Arquivos finais da compilação
+│   ├── Bloco de Notas.exe
+│   └── arquivos auxiliares
+│
+├── bloco_de_not.py          # Código-fonte principal
+├── Bloco de Notas.spec      # Configuração do PyInstaller
 └── README.md
+```
 
-O projeto é composto por um único arquivo Python, responsável por toda a execução da aplicação.
+## 🚀 Como utilizar
 
-⚙️ Como executar
+### Opção 1 – Executável Windows
 
-Pré-requisitos:
+Para utilizar o aplicativo sem precisar executar o código Python:
 
-Python instalado na máquina.
+1. Acesse a pasta `dist`.
+2. Execute o arquivo `Bloco de Notas.exe`.
+3. Utilize o aplicativo normalmente.
 
-Execução:
+### Opção 2 – Executar pelo Python
+
+**Pré-requisitos:**
+- Python instalado no computador.
 
 Clone o repositório:
 
-git clone https://github.com/Gilson2/Bloco-de-Notas.git
+```bash
+git clone https://github.com/Gilson2/Bloco-de-Notas/
+```
 
-Entre na pasta do projeto:
+Entre na pasta:
 
-cd Bloco de Notas
+```bash
+cd "Bloco de Notas"
+```
 
 Execute a aplicação:
 
-python Bloco-de-Notas.py
+```bash
+python bloco_de_not.py
+```
 
-Ou
+## 🔨 Gerando o executável
 
-Utilize a versão executavel, disponivel na pasta buidle.
+Caso queira gerar novamente o executável, instale o PyInstaller:
 
-🎯 Objetivo
+```bash
+pip install pyinstaller
+```
 
-Projeto desenvolvido com o propósito de praticar Python e criar uma ferramenta simples para leitura de arquivos de texto, priorizando leveza, praticidade e facilidade de utilização.
+Execute a configuração de compilação:
+
+```bash
+pyinstaller "Bloco de Notas.spec"
+```
+
+Após a compilação, o executável será disponibilizado na pasta `dist`.
+
+## 🎯 Objetivo do projeto
+
+Projeto desenvolvido como parte da minha jornada de aprendizado em Python, explorando o desenvolvimento de aplicações desktop e a distribuição de softwares por meio de executáveis Windows.
+
+A proposta é oferecer uma alternativa simples e leve para a visualização de arquivos de texto.
+
+## 👨‍💻 Autor
+
+**Gilson Calixto**
+
+Desenvolvedor de Software | Python | Automação
+
+---
+
+⭐ Gostou do projeto? Considere deixar uma estrela no repositório!
