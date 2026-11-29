@@ -20,9 +20,9 @@ Python – Linguagem utilizada no desenvolvimento.
 
 📂 Estrutura do projeto
 
-Visualizador-TXT/
+Bloco de Notas/
 │
-├── main.py
+├── bloco_de_not.py
 └── README.md
 
 O projeto é composto por um único arquivo Python, responsável por toda a execução da aplicação.
@@ -37,15 +37,19 @@ Execução:
 
 Clone o repositório:
 
-git clone URL_DO_REPOSITORIO
+git clone https://github.com/Gilson2/Bloco-de-Notas.git
 
 Entre na pasta do projeto:
 
-cd Visualizador-TXT
+cd Bloco de Notas
 
 Execute a aplicação:
 
-python main.py
+python Bloco-de-Notas.py
+
+Ou
+
+Utilize a versão executavel, disponivel na pasta buidle.
 
 🎯 Objetivo
 
